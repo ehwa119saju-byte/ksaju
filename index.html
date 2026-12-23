@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title data-i18n="meta.title">2027 K-Saju Forecast &amp; Lifetime Reading | Ehwaroun, Busan</title>
+<meta name="description" content="A personal 2027 saju (BaZi) reading written by a real master at our storefront in Busan, Korea. 30-page PDF with a Lucky Gemstone Guide for $19, or the 62-page lifetime + 2027 bundle with a Custom Korean Minhwa Talisman as a 9:16 phone wallpaper for $29.">
+<meta name="theme-color" content="#0E1A33">
+<meta property="og:type" content="website">
+<meta property="og:title" content="2027 K-Saju Forecast | Ehwaroun, Busan">
+<meta property="og:description" content="A personal 2027 saju reading written by a real master at our storefront in Busan, Korea. 30-page PDF $19 · Lifetime + 2027 bundle $29.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230E1A33'/%3E%3Crect x='14' y='14' width='36' height='36' rx='6' fill='%23A63A2E'/%3E%3Ctext x='32' y='45' font-size='28' text-anchor='middle' fill='%23F8F2E4' font-family='serif'%3E%E7%A6%8F%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --ivory:#F8F2E4; --ivory-2:#F1E7D2; --paper:#FFFDF7;
+  --navy:#0E1A33; --navy-2:#132347; --navy-3:#22396A;
+  --gold:#C7A24C; --gold-2:#E3C681; --gold-3:#8F6B22;
+  --seal:#A63A2E; --ink:#1D1A15; --muted:#6E6557;
+  --line:rgba(143,107,34,.26);
+  --radius:18px;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Noto Serif KR","Noto Serif SC","Songti SC","SimSun",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Apple SD Gothic Neo","Noto Sans KR","PingFang SC","Microsoft YaHei",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--ivory);line-height:1.65;font-size:16px}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3,.serif{font-family:var(--serif);font-weight:600;line-height:1.24;letter-spacing:.01em;margin:0}
+p{margin:0}
+ul{margin:0}
+.wrap{width:100%;max-width:1100px;margin:0 auto;padding:0 20px}
+section[id]{scroll-margin-top:78px}
+.sec{padding:60px 0}
+@media(min-width:800px){.sec{padding:88px 0}}
+
+/* draft bar */
+#draft-bar{background:#7A2E12;color:#FFF3DC;font-size:13px;padding:9px 16px;text-align:center;line-height:1.5}
+#draft-bar[hidden]{display:none}
+#draft-bar.flash{animation:dflash .45s ease 2}
+@keyframes dflash{50%{background:#B4532A}}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(11,21,48,.95);border-bottom:1px solid rgba(227,198,129,.25);color:var(--ivory)}
+.site-header .wrap{display:flex;align-items:center;gap:12px;min-height:62px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:0 0 auto}
+.brand-seal{width:34px;height:34px;border-radius:8px;background:var(--seal);color:#F8F2E4;display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:20px;box-shadow:inset 0 0 0 1.5px rgba(248,242,228,.55);flex:0 0 auto}
+.brand-word{display:flex;flex-direction:column;line-height:1.15}
+.brand-word strong{font-family:var(--serif);letter-spacing:.16em;font-size:15px;color:var(--gold-2)}
+.brand-word small{font-size:9.5px;letter-spacing:.06em;color:rgba(248,242,228,.72);white-space:nowrap}
+.site-nav{display:none;gap:22px;font-size:14px;margin-left:auto}
+.site-nav a{text-decoration:none;color:rgba(248,242,228,.85)}
+.site-nav a:hover{color:var(--gold-2)}
+.lang-toggle{margin-left:auto;display:flex;border:1px solid rgba(227,198,129,.45);border-radius:999px;padding:2px;gap:2px;background:rgba(255,255,255,.04);flex:0 0 auto}
+.lang-btn{appearance:none;border:0;background:transparent;color:rgba(248,242,228,.82);font:inherit;font-size:12.5px;padding:6px 10px;border-radius:999px;cursor:pointer;line-height:1.2}
+.lang-btn.on{background:var(--gold);color:#0E1A33;font-weight:700}
+@media(min-width:960px){
+  .site-nav{display:flex}
+  .lang-toggle{margin-left:6px}
+}
+@media(max-width:389px){
+  .brand-word small{display:none}
+  .lang-btn{padding:6px 8px;font-size:12px}
+}
+@media(max-width:359px){
+  .site-header .wrap{padding:0 14px;gap:8px}
+  .brand-seal{width:30px;height:30px;font-size:17px}
+  .brand-word strong{font-size:13.5px;letter-spacing:.1em}
+  .lang-btn{padding:5px 7px;font-size:11.5px}
+}
+
+/* hero */
+.hero{position:relative;background:
+  radial-gradient(900px 520px at 85% 6%, rgba(199,162,76,.24), transparent 62%),
+  radial-gradient(700px 480px at 0% 100%, rgba(166,58,46,.20), transparent 62%),
+  linear-gradient(180deg,#0B1530 0%, #122247 55%, #0E1A33 100%);
+  color:var(--ivory);padding:42px 0 54px;overflow:hidden}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.75}
+.hero-grid{display:grid;gap:34px;align-items:center}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.14fr .86fr;gap:28px}.hero{padding:68px 0 78px}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-2);font-weight:700}
+.eyebrow::before{content:"";width:26px;height:1px;background:currentColor;display:inline-block}
+.hero h1{font-size:clamp(31px,7.2vw,56px);margin:16px 0 16px;color:#FBF6EA}
+.hero-lead{font-size:clamp(15.5px,2.2vw,18px);color:rgba(248,242,228,.86);max-width:56ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 18px}
+.badges{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px;color:rgba(248,242,228,.82);padding:0;list-style:none}
+.badges li{display:flex;align-items:center;gap:8px}
+.badges li::before{content:"";width:6px;height:6px;background:var(--gold);transform:rotate(45deg);display:inline-block;flex:0 0 auto}
+.hero-note{margin-top:20px;font-size:12.5px;letter-spacing:.16em;color:var(--gold-2);text-transform:uppercase}
+.emblem-wrap{display:flex;justify-content:center}
+.emblem{width:min(78vw,390px);height:auto;filter:drop-shadow(0 18px 40px rgba(0,0,0,.4))}
+.ring-text{font-family:Georgia,"Noto Serif KR","Noto Serif SC",serif}
+.launch-pill{display:inline-flex;align-items:center;gap:8px;background:rgba(199,162,76,.16);border:1px solid rgba(227,198,129,.6);color:var(--gold-2);font-size:12px;font-weight:700;letter-spacing:.05em;padding:6px 13px;border-radius:999px;margin:14px 0 0;line-height:1.45}
+.launch-pill::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold-2);flex:0 0 auto}
+.hero-picks{display:grid;gap:14px;margin-top:30px}
+@media(min-width:760px){.hero-picks{grid-template-columns:1fr 1fr}}
+.hero-pick{display:flex;gap:16px;align-items:center;background:rgba(248,242,228,.07);border:1px solid rgba(227,198,129,.45);border-radius:18px;padding:14px 18px 14px 14px;box-shadow:0 10px 26px rgba(0,0,0,.18)}
+.hero-pick .pick-art{flex:0 0 auto;width:62px;height:92px;border-radius:12px;overflow:hidden;display:block;box-shadow:0 6px 16px rgba(0,0,0,.3);border:1px solid rgba(227,198,129,.55)}
+.hero-pick .pick-art svg{width:100%;height:100%;display:block}
+.pick-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
+.pick-kicker{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.pick-copy strong{font-family:var(--serif);font-size:17px;line-height:1.3;color:#FBF6EA}
+.pick-copy .pick-desc{font-size:13px;color:rgba(248,242,228,.78);line-height:1.45}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:700;font-size:15.5px;padding:14px 22px;border-radius:999px;border:1px solid transparent;transition:transform .15s ease, box-shadow .15s ease, background .15s ease;cursor:pointer;line-height:1.3}
+.btn-gold{background:linear-gradient(180deg,#EBD296,#C7A24C);color:#0E1A33;box-shadow:0 10px 24px rgba(199,162,76,.28)}
+.btn-gold:hover{transform:translateY(-1px)}
+.btn-ghost{border-color:rgba(227,198,129,.6);color:var(--gold-2);background:transparent}
+.btn-ghost:hover{background:rgba(227,198,129,.1)}
+.btn-navy{border-color:var(--navy);color:var(--navy);background:transparent}
+.btn-navy:hover{background:rgba(14,26,51,.06)}
+.btn-block{display:flex;width:100%}
+
+/* trust */
+.trust{background:var(--ivory-2);border-bottom:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 16px;padding:26px 20px}
+@media(min-width:820px){.trust .wrap{grid-template-columns:repeat(4,1fr);padding:30px 20px}}
+.trust-item strong{display:block;font-family:var(--serif);font-size:19px;color:var(--navy)}
+.trust-item span{font-size:13px;color:var(--muted)}
+
+/* section heads */
+.sec-head{max-width:740px;margin:0 0 32px}
+.sec-head .eyebrow{color:var(--gold-3)}
+.sec-head h2{font-size:clamp(26px,4.6vw,40px);color:var(--navy);margin:12px 0 12px}
+.sec-head p{color:var(--muted);font-size:16.5px}
+.sec-navy{background:linear-gradient(180deg,#0E1A33,#132347 60%,#0E1A33);color:var(--ivory)}
+.sec-navy .sec-head h2{color:#FBF6EA}
+.sec-navy .sec-head p{color:rgba(248,242,228,.8)}
+.sec-navy .sec-head .eyebrow{color:var(--gold-2)}
+
+/* cards */
+.grid-4{display:grid;gap:16px;grid-template-columns:1fr}
+@media(min-width:640px){.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:980px){.grid-4{grid-template-columns:repeat(4,1fr)}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:0 6px 22px rgba(14,26,51,.05)}
+.card .card-num{font-family:var(--serif);font-size:14px;color:var(--gold-3);letter-spacing:.16em}
+.card h3{font-size:19.5px;color:var(--navy);margin:10px 0 8px}
+.card p{font-size:14.5px;color:var(--muted)}
+
+/* inside */
+.inside-grid{display:grid;gap:30px}
+@media(min-width:960px){.inside-grid{grid-template-columns:1.04fr .96fr;gap:40px;align-items:start}}
+.feature-list{list-style:none;padding:0;display:grid;gap:14px}
+.feature-list li{position:relative;padding-left:22px}
+.feature-list li::before{content:"";position:absolute;left:0;top:.55em;width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
+.feature-list strong{display:block;font-family:var(--serif);color:var(--navy);font-size:17.5px;font-weight:600}
+.feature-list span{font-size:14px;color:var(--muted)}
+.sec-navy .feature-list strong{color:#FBF6EA}
+.sec-navy .feature-list span{color:rgba(248,242,228,.76)}
+.preview-cap{font-size:12.5px;color:var(--gold-3);text-align:center;margin-top:12px}
+.sec-navy .preview-cap{color:var(--gold-2)}
+
+/* mock report pages */
+.mock-row{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;align-items:start}
+.mock{position:relative;border-radius:12px;overflow:hidden;box-shadow:0 14px 30px rgba(14,26,51,.2)}
+.mock-cover,.mock-month,.mock-elements{aspect-ratio:3/4.25}
+.mock-cover{background:radial-gradient(120% 90% at 50% 0%,#22396A,#101F41 72%);border:1px solid var(--gold);color:var(--ivory);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;padding:12px}
+.mc-top{font-family:var(--serif);font-size:30px;color:var(--gold-2);letter-spacing:.08em;line-height:1}
+.mc-dw{font-size:11px;letter-spacing:.3em;color:rgba(248,242,228,.72)}
+.mc-title{font-family:var(--serif);font-size:15px;letter-spacing:.12em;color:#FBF6EA;line-height:1.35}
+.mc-seal{width:44px;height:44px;border-radius:8px;background:var(--seal);display:grid;place-items:center;font-family:var(--serif);font-size:26px;color:#F8F2E4;font-weight:700;margin-top:4px}
+.mc-foot{position:absolute;bottom:10px;left:0;right:0;font-size:8px;letter-spacing:.18em;color:rgba(227,198,129,.78)}
+.mock-page{background:var(--paper);border:1px solid var(--line);padding:14px 12px;display:flex;flex-direction:column;gap:8px}
+.mp-kicker{font-size:8.5px;letter-spacing:.2em;color:var(--gold-3);font-weight:700}
+.mp-month{font-family:var(--serif);font-size:20px;color:var(--navy);line-height:1.1}
+.track{flex:1;height:6px;border-radius:99px;background:rgba(14,26,51,.1);overflow:hidden;display:block}
+.track b{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--gold-3),var(--gold-2))}
+.el-row,.score{display:flex;align-items:center;gap:7px;font-size:10px;color:var(--navy)}
+.el-row span{width:15px;font-family:var(--serif);font-size:13px}
+.score em{font-style:normal;width:42px;font-size:9.5px;color:var(--muted)}
+.mp-lines{display:grid;gap:5px;margin-top:4px}
+.mp-lines span{height:5px;border-radius:99px;background:rgba(14,26,51,.09)}
+.mp-lines span:nth-child(2){width:84%}
+.mp-lines span:nth-child(3){width:62%}
+.mp-note{margin-top:auto;font-size:8.5px;color:var(--muted);letter-spacing:.04em}
+.mock-talisman{position:relative;overflow:hidden;aspect-ratio:9/16;background:linear-gradient(180deg,#F9ECD0 0%,#ECD6A6 52%,#C7A24C 100%);border:1px solid var(--gold-3);display:flex;flex-direction:column;align-items:center;padding:18px 10px 14px}
+.mt-art{position:absolute;inset:0;width:100%;height:100%}
+.mt-kicker{position:relative;font-size:7.5px;letter-spacing:.22em;color:#6B4E1E;font-weight:700;text-align:center}
+.mt-dw{position:relative;font-family:var(--serif);font-size:24px;color:#3B2A12;writing-mode:vertical-rl;letter-spacing:.2em;margin:12px 0 0;line-height:1.1}
+.mt-small{position:relative;font-size:7.5px;letter-spacing:.2em;color:#6B4E1E;margin-top:8px;text-align:center}
+.mt-seal{position:relative;margin-top:auto;width:38px;height:38px;border-radius:7px;background:var(--seal);color:#F8F2E4;display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:22px}
+.phone-frame{position:relative;padding:8px;border-radius:24px;background:#0B1530;border:1px solid var(--gold-3);box-shadow:0 14px 30px rgba(14,26,51,.25)}
+.phone-frame::before{content:"";position:absolute;top:13px;left:50%;transform:translateX(-50%);width:32%;height:5px;border-radius:99px;background:rgba(248,242,228,.4);z-index:3}
+.phone-frame .mock-talisman{border-radius:15px;border:0}
+.mock-gem{grid-column:1/-1;aspect-ratio:auto;padding:16px 14px;gap:8px}
+.gem-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:2px}
+.gem{background:rgba(14,26,51,.045);border:1px solid rgba(143,107,34,.24);border-radius:12px;padding:9px 6px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:4px}
+.gem b{font-family:var(--serif);font-size:17px;color:var(--navy);line-height:1}
+.gem i{display:block;width:16px;height:16px;border-radius:50%;box-shadow:inset 0 0 0 2px rgba(255,255,255,.45)}
+.gem span{font-size:9px;color:var(--muted);line-height:1.25}
+
+/* bundle (navy section) */
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}
+.stat{background:rgba(248,242,228,.06);border:1px solid rgba(227,198,129,.3);border-radius:14px;padding:14px 8px;text-align:center}
+.stat strong{display:block;font-family:var(--serif);font-size:clamp(17px,4.6vw,26px);color:var(--gold-2);line-height:1.2}
+.stat span{font-size:11.5px;color:rgba(248,242,228,.72);letter-spacing:.04em}
+.bundle-card{background:rgba(248,242,228,.05);border:1px solid rgba(227,198,129,.3);border-radius:18px;padding:24px 22px}
+.bundle-list{list-style:none;padding:0;display:grid;gap:16px}
+.bundle-list li strong{display:block;font-family:var(--serif);font-size:18.5px;color:#FBF6EA}
+.bundle-list li span{font-size:14px;color:rgba(248,242,228,.76)}
+
+/* plans */
+.plans{display:grid;gap:20px;align-items:stretch;margin-top:6px}
+@media(min-width:820px){.plans{grid-template-columns:1fr 1fr;gap:22px}}
+.plan{position:relative;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:28px 22px 24px;display:flex;flex-direction:column;box-shadow:0 10px 30px rgba(14,26,51,.06)}
+.plan.featured{background:linear-gradient(180deg,#152750,#0E1A33);color:var(--ivory);border:1.5px solid var(--gold);box-shadow:0 18px 44px rgba(14,26,51,.28)}
+.plan-badge{position:absolute;top:-13px;left:22px;background:var(--gold);color:#0E1A33;font-size:11.5px;font-weight:700;letter-spacing:.06em;padding:5px 12px;border-radius:999px;white-space:nowrap}
+.plan-name{font-family:var(--serif);font-size:22px;color:var(--navy);line-height:1.3}
+.featured .plan-name{color:var(--gold-2)}
+.plan-price{display:flex;align-items:baseline;gap:8px;margin:12px 0 2px}
+.plan-price strong{font-family:var(--serif);font-size:54px;line-height:1;color:var(--navy)}
+.featured .plan-price strong{color:#FBF6EA}
+.plan-price span{font-size:12.5px;color:var(--muted);letter-spacing:.05em}
+.featured .plan-price span{color:rgba(248,242,228,.72)}
+.plan-tag{font-size:14.5px;color:var(--muted);margin:0 0 16px}
+.featured .plan-tag{color:rgba(248,242,228,.84)}
+.plan ul{list-style:none;padding:0;display:grid;gap:9px;margin-bottom:22px}
+.plan li{position:relative;padding-left:24px;font-size:14.5px}
+.plan li::before{content:"\2713";position:absolute;left:0;top:0;color:var(--gold-3);font-weight:700}
+.featured li::before{color:var(--gold-2)}
+.plan .btn{margin-top:auto}
+.plan-note{font-size:12px;color:var(--muted);text-align:center;margin-top:9px}
+.featured .plan-note{color:rgba(248,242,228,.66)}
+.plans-secure{margin-top:22px;font-size:13px;color:var(--muted);text-align:center}
+
+/* how */
+.sec-alt{background:var(--ivory-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;gap:16px}
+@media(min-width:860px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:24px 22px;display:flex;flex-direction:column}
+.step-num{font-family:var(--serif);font-size:42px;line-height:1;color:var(--gold)}
+.step h3{font-size:20px;color:var(--navy);margin:10px 0 8px}
+.step p{font-size:14.5px;color:var(--muted)}
+.step .btn{margin-top:16px}
+.step-note{font-size:12.5px;color:var(--gold-3);margin-top:10px}
+.how-help{margin-top:22px;text-align:center;font-size:14.5px;color:var(--muted)}
+.how-help a{color:var(--navy);font-weight:700;text-decoration-color:var(--gold)}
+.prepare{margin-top:26px;background:var(--paper);border:1px dashed var(--gold);border-radius:18px;padding:20px 22px}
+.prepare h3{font-size:17px;color:var(--navy);margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}
+.chips li{font-size:13px;background:var(--ivory-2);border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--ink)}
+
+/* master */
+.master-grid{display:grid;gap:26px;align-items:center}
+@media(min-width:900px){.master-grid{grid-template-columns:1.05fr .95fr;gap:40px}}
+.master-copy p{font-size:15px;color:rgba(248,242,228,.82);margin-top:12px}
+.master-facts{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:10px}
+.master-facts li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:rgba(248,242,228,.86)}
+.master-facts li::before{content:"";flex:0 0 auto;width:7px;height:7px;margin-top:.55em;background:var(--gold);transform:rotate(45deg)}
+.quote-card{margin:0;background:rgba(248,242,228,.06);border:1px solid rgba(227,198,129,.35);border-radius:20px;padding:28px 24px}
+.quote-card blockquote{margin:0;font-family:var(--serif);font-size:clamp(20px,2.6vw,26px);line-height:1.45;color:#FBF6EA}
+.quote-card figcaption{margin-top:14px;font-size:13px;letter-spacing:.08em;color:var(--gold-2)}
+
+/* faq */
+.faq{display:grid;gap:10px;max-width:840px}
+.faq details{background:var(--paper);border:1px solid var(--line);border-radius:14px}
+.faq summary{list-style:none;cursor:pointer;padding:16px 46px 16px 18px;font-family:var(--serif);font-size:17px;color:var(--navy);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-52%);font-family:var(--serif);font-size:22px;color:var(--gold-3);line-height:1}
+.faq details[open] summary::after{content:"\2013"}
+.faq details p{padding:0 18px 16px;font-size:14.5px;color:var(--muted)}
+
+/* contact */
+.contact{text-align:center;padding:66px 0 74px;background:radial-gradient(620px 300px at 50% 0%, rgba(199,162,76,.24), transparent 70%), var(--ivory)}
+.contact h2{font-size:clamp(28px,5vw,44px);color:var(--navy)}
+.contact .contact-lead{margin:12px auto 24px;color:var(--muted);max-width:52ch}
+.contact-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.contact-mail{margin-top:20px;font-size:14px;color:var(--muted)}
+.contact-mail a{color:var(--navy);font-weight:700}
+
+/* footer */
+.site-footer{background:#0B1530;color:rgba(248,242,228,.78);padding:38px 0 44px;font-size:13px}
+.foot-grid{display:grid;gap:18px}
+@media(min-width:760px){.foot-grid{grid-template-columns:1.2fr 1fr 1fr}}
+.site-footer strong.f-brand{font-family:var(--serif);letter-spacing:.16em;color:var(--gold-2);font-size:15px}
+.site-footer p{margin-top:8px}
+.foot-links{display:flex;flex-direction:column;gap:6px}
+.foot-soon{color:rgba(248,242,228,.55)}
+.site-footer a{color:var(--gold-2);text-decoration:none}
+.foot-bottom{margin-top:24px;padding-top:16px;border-top:1px solid rgba(227,198,129,.2);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-size:12px;color:rgba(248,242,228,.55)}
+
+/* mobile bottom bar */
+.mobile-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(227,198,129,.4);border-top:1px solid rgba(227,198,129,.45);padding-bottom:env(safe-area-inset-bottom)}
+.mobile-bar a{display:flex;align-items:center;justify-content:center;gap:6px;padding:11px 6px;text-decoration:none;background:#0E1A33;color:var(--ivory);font-size:12px;min-width:0}
+.mobile-bar a small{font-size:11.5px;white-space:nowrap}
+.mobile-bar a strong{font-family:var(--serif);color:var(--gold-2);font-size:17px}
+.mobile-bar a.mb-gold{background:linear-gradient(180deg,#EBD296,#C7A24C);color:#0E1A33}
+.mobile-bar a.mb-gold strong{color:#0E1A33}
+@media(min-width:860px){.mobile-bar{display:none}}
+@media(max-width:859px){body{padding-bottom:54px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body id="top">
+
+<!-- ═══════════════════════════════════════════════════════════════
+     이화로운 · 해외 K-Saju 랜딩 페이지 (단일 HTML, 외부 요청 0)
+     ▶ 연결된 링크 (2026-12-24):
+        1) PayPal $19 : https://www.paypal.com/ncp/payment/JRD26K9ECKBXU
+        2) PayPal $29 : https://www.paypal.com/ncp/payment/ZVJFY8PHRQJZS
+        3) 생년월일시 입력 구글 폼 : 아래 responderUri (ehwa119.saju@gmail.com 계정)
+           https://docs.google.com/forms/d/e/1FAIpQLSeid2ETcISk-MVQSoZhTwl1KBrSVcgNP2oSK5ldZrbd5GV4Aw/viewform
+        4) Threads : 아직 핸들 미생성 — 푸터에 깨지는 링크 대신 "opening soon" 안내만 표시합니다.
+     ▶ 자리표시자(YOUR_...)가 남아 있으면 페이지 맨 위에 "미리보기 초안" 안내 띠가 자동으로 보입니다.
+     ▶ 언어: 오른쪽 위 EN / 中文 / 한국어 (브라우저 언어로 자동 시작)
+     ═══════════════════════════════════════════════════════════════ -->
+
+<div id="draft-bar" role="status" hidden data-i18n="draft.bar">DRAFT PREVIEW — payment and form links are not connected yet. Replace the YOUR_… placeholders before sharing.</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Ehwaroun">
+      <span class="brand-seal" aria-hidden="true">福</span>
+      <span class="brand-word">
+        <strong>EHWAROUN</strong>
+        <small data-i18n="brand.sub">K-Saju by a Real Busan Master</small>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#plans" data-i18n="nav.plans">Readings</a>
+      <a href="#how" data-i18n="nav.how">How it works</a>
+      <a href="#about" data-i18n="nav.about">The Master</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+    </nav>
+    <div class="lang-toggle" role="group" aria-label="Language / 语言 / 언어">
+      <button type="button" class="lang-btn on" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
+      <button type="button" class="lang-btn" data-lang="ko" aria-pressed="false">한국어</button>
+    </div>
+  </div>
+</header>
+
+<!-- ───────── HERO ───────── -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow" data-i18n="hero.eyebrow">K-Saju · Busan, Korea · A real storefront in Jeonpo</span>
+      <p class="launch-pill" data-i18n="hero.launch">Launch Special · 2027 Forecast $19 · Lifetime + 2027 Bundle $29</p>
+      <h1 data-i18n="hero.title">Your 2027, written by a real Busan saju master.</h1>
+      <p class="hero-lead" data-i18n="hero.lead">A 30-page personal 2027 forecast with your own Lucky Gemstone / Crystal Guide — or the 62-page lifetime + 2027 bundle that adds a Custom Korean Minhwa Talisman, drawn for your chart as a 9:16 phone wallpaper. Every chart is read by hand at our storefront near Jeonpo Station, Busan.</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href="#plans" data-i18n="hero.cta1">See the two readings</a>
+        <a class="btn btn-ghost" href="#how" data-i18n="hero.cta2">How it works</a>
+      </div>
+      <ul class="badges">
+        <li data-i18n="hero.badge1">Real storefront in Busan</li>
+        <li data-i18n="hero.badge2">Lucky Gemstone / Crystal Guide included</li>
+        <li data-i18n="hero.badge3">Minhwa talisman 9:16 phone wallpaper ($29 bundle)</li>
+        <li data-i18n="hero.badge4">PDF by email in 24 hours</li>
+      </ul>
+      <p class="hero-note" data-i18n="hero.note">2027 丁未 · The Year of the Fire Goat</p>
+    </div>
+    <div class="emblem-wrap">
+      <svg class="emblem" viewBox="0 0 520 520" role="img" aria-label="Ehwaroun 2027 K-Saju seal" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <defs>
+          <radialGradient id="emGlow" cx="50%" cy="40%" r="68%">
+            <stop offset="0%" stop-color="#28437C"/>
+            <stop offset="62%" stop-color="#14264E"/>
+            <stop offset="100%" stop-color="#0B1530"/>
+          </radialGradient>
+          <linearGradient id="emGold" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#F0D79A"/>
+            <stop offset="45%" stop-color="#C7A24C"/>
+            <stop offset="100%" stop-color="#8F6B22"/>
+          </linearGradient>
+          <path id="ringPath" d="M260,260 m-206,0 a206,206 0 1,1 412,0 a206,206 0 1,1 -412,0"/>
+        </defs>
+        <circle cx="260" cy="260" r="256" fill="url(#emGlow)"/>
+        <circle cx="260" cy="260" r="250" fill="none" stroke="url(#emGold)" stroke-width="2.5"/>
+        <circle cx="260" cy="260" r="237" fill="none" stroke="url(#emGold)" stroke-width="1" opacity=".65"/>
+        <circle cx="260" cy="260" r="170" fill="none" stroke="url(#emGold)" stroke-width="1.4" opacity=".85"/>
+        <text class="ring-text" fill="#E3C681" font-size="21" letter-spacing="3.5">
+          <textPath href="#ringPath" xlink:href="#ringPath" startOffset="0" textLength="1288" lengthAdjust="spacing">K-SAJU · BUSAN · 2027 · 丁未 · EHWAROUN · K-SAJU · BUSAN · 2027 · 丁未 · EHWAROUN · </textPath>
+        </text>
+        <circle cx="260" cy="10" r="4" fill="#E3C681"/>
+        <circle cx="510" cy="260" r="4" fill="#E3C681"/>
+        <circle cx="260" cy="510" r="4" fill="#E3C681"/>
+        <circle cx="10" cy="260" r="4" fill="#E3C681"/>
+        <text x="260" y="192" text-anchor="middle" fill="#E3C681" font-size="30" letter-spacing="7" font-family="Georgia, serif">2027</text>
+        <text x="260" y="222" text-anchor="middle" fill="#F8F2E4" font-size="13.5" letter-spacing="4" font-family="Georgia, 'Noto Serif KR', serif" opacity=".9">丁未 · FIRE GOAT</text>
+        <g transform="rotate(-4 260 306)">
+          <rect x="196" y="242" width="128" height="128" rx="14" fill="#A63A2E"/>
+          <rect x="204" y="250" width="112" height="112" rx="9" fill="none" stroke="#F8F2E4" stroke-width="2" opacity=".82"/>
+          <text x="260" y="337" text-anchor="middle" font-size="84" fill="#F8F2E4" font-family="'Noto Serif SC','Songti SC','SimSun',serif" font-weight="700">福</text>
+        </g>
+        <text x="260" y="408" text-anchor="middle" fill="#E3C681" font-size="13.5" letter-spacing="4.5" font-family="Georgia, serif">JEONPO · BUSAN</text>
+      </svg>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="hero-picks">
+      <article class="hero-pick">
+        <span class="pick-art" aria-hidden="true">
+          <svg viewBox="0 0 64 96" xmlns="http://www.w3.org/2000/svg">
+            <defs><linearGradient id="hpT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F9ECD0"/><stop offset=".55" stop-color="#ECD6A6"/><stop offset="1" stop-color="#C7A24C"/></linearGradient></defs>
+            <rect width="64" height="96" fill="url(#hpT)"/>
+            <circle cx="32" cy="18" r="10" fill="#B8442F"/>
+            <text x="32" y="44" text-anchor="middle" font-family="Georgia, 'Noto Serif SC', serif" font-size="13" fill="#3B2A12" letter-spacing="1">丁未</text>
+            <path d="M0 62 L16 50 L27 58 L40 44 L64 62 V96 H0 Z" fill="#6B4E1E" opacity=".42"/>
+            <path d="M0 76 L20 62 L34 70 L50 56 L64 70 V96 H0 Z" fill="#3B2A12" opacity=".52"/>
+            <rect x="24" y="80" width="16" height="11" rx="2.5" fill="#A63A2E"/>
+            <text x="32" y="88.5" text-anchor="middle" font-family="Georgia, serif" font-size="7.5" fill="#F8F2E4">福</text>
+          </svg>
+        </span>
+        <span class="pick-copy">
+          <span class="pick-kicker" data-i18n="hero.pick1.k">IN THE $29 BUNDLE</span>
+          <strong data-i18n="hero.pick1.t">Custom Korean Minhwa Talisman · 9:16 Phone Wallpaper</strong>
+          <span class="pick-desc" data-i18n="hero.pick1.d">A Korean folk-painting charm drawn for your chart — set it straight on your lock screen.</span>
+        </span>
+      </article>
+      <article class="hero-pick">
+        <span class="pick-art" aria-hidden="true">
+          <svg viewBox="0 0 64 96" xmlns="http://www.w3.org/2000/svg">
+            <rect width="64" height="96" fill="#152750"/>
+            <circle cx="32" cy="24" r="17" fill="#E3C681" opacity=".14"/>
+            <polygon points="32,10 45,26 40,56 32,66 24,56 19,26" fill="#9A7AD8"/>
+            <polygon points="32,10 45,26 32,33 19,26" fill="#C6ACF2"/>
+            <polygon points="32,10 32,33 19,26" fill="#B394EC"/>
+            <polygon points="19,26 32,33 24,56" fill="#8A6ACB" opacity=".85"/>
+            <polygon points="45,26 32,33 40,56" fill="#7B5CBC" opacity=".85"/>
+            <circle cx="16" cy="76" r="5" fill="#4E8F6A"/>
+            <circle cx="32" cy="80" r="6" fill="#C9852F"/>
+            <circle cx="48" cy="76" r="5" fill="#6C8FD6"/>
+            <text x="32" y="93" text-anchor="middle" font-family="Georgia, serif" font-size="6.5" fill="#E3C681" letter-spacing="1.5">5 ELEMENTS</text>
+          </svg>
+        </span>
+        <span class="pick-copy">
+          <span class="pick-kicker" data-i18n="hero.pick2.k">IN EVERY REPORT</span>
+          <strong data-i18n="hero.pick2.t">Your Lucky Gemstone / Crystal Guide</strong>
+          <span class="pick-desc" data-i18n="hero.pick2.d">Gemstones and crystals picked from your Five Elements — what to keep close, and why.</span>
+        </span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── TRUST STRIP ───────── -->
+<section class="trust" aria-label="Highlights">
+  <div class="wrap">
+    <div class="trust-item"><strong data-i18n="trust.1.t">Read by hand</strong><span data-i18n="trust.1.d">At our table in Busan, not auto-generated</span></div>
+    <div class="trust-item"><strong data-i18n="trust.2.t">Lucky Gemstone Guide</strong><span data-i18n="trust.2.d">Crystals picked for your Five Elements</span></div>
+    <div class="trust-item"><strong data-i18n="trust.3.t">Minhwa talisman · 9:16</strong><span data-i18n="trust.3.d">Custom phone wallpaper in the bundle</span></div>
+    <div class="trust-item"><strong data-i18n="trust.4.t">24 hours</strong><span data-i18n="trust.4.d">PDF by email in 24 hours</span></div>
+  </div>
+</section>
+
+<!-- ───────── WHY ───────── -->
+<section class="sec" id="why">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" data-i18n="why.eyebrow">Why it is different</span>
+      <h2 data-i18n="why.title">Why it isn’t just another automatic fortune report</h2>
+      <p data-i18n="why.lead">There are plenty of websites that turn a birth date into a paragraph. This is different — it comes from a working saju practice with a door, a table and real people who sit across from it.</p>
+    </div>
+    <div class="grid-4">
+      <article class="card">
+        <span class="card-num">01</span>
+        <h3 data-i18n="why.1.t">A real storefront in Busan</h3>
+        <p data-i18n="why.1.d">Ehwaroun is a saju and tarot salon near Jeonpo Station, Busan — open 13:00–20:00 by reservation. The same master who reads for guests at the table writes your report.</p>
+      </article>
+      <article class="card">
+        <span class="card-num">02</span>
+        <h3 data-i18n="why.2.t">Your own chart, calculated carefully</h3>
+        <p data-i18n="why.2.d">Four Pillars (八字) from your exact birth date, time and city, with your Five Elements balance, 10-year luck cycles and a 2027 monthly flow aligned to the 24 solar terms.</p>
+      </article>
+      <article class="card">
+        <span class="card-num">03</span>
+        <h3 data-i18n="why.3.t">Written for real decisions</h3>
+        <p data-i18n="why.3.d">Career, money, love, moving home, changing jobs, buying or selling property, health and caution periods — in plain language you can act on, not riddles.</p>
+      </article>
+      <article class="card">
+        <span class="card-num">04</span>
+        <h3 data-i18n="why.4.t">A minhwa phone wallpaper + a gemstone guide</h3>
+        <p data-i18n="why.4.d">The $29 bundle adds a Korean folk-painting talisman in 9:16, drawn for your lock screen. Every report also includes a Lucky Gemstone / Crystal Guide built from your Five Elements.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── INSIDE 2027 ───────── -->
+<section class="sec sec-alt" id="inside">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" data-i18n="inside.eyebrow">Inside the report · 30 pages</span>
+      <h2 data-i18n="inside.title">Inside the 2027 Forecast</h2>
+      <p data-i18n="inside.lead">Every page is built around your chart — not a generic horoscope.</p>
+    </div>
+    <div class="inside-grid">
+      <ul class="feature-list">
+        <li><strong data-i18n="inside.1.t">2027 丁未 — the year at a glance</strong><span data-i18n="inside.1.d">The overall tone of the Fire Goat year for you: what it opens and what it asks.</span></li>
+        <li><strong data-i18n="inside.2.t">Twelve monthly pages</strong><span data-i18n="inside.2.d">One page for each month of 2027, with scores for career, money, people and health.</span></li>
+        <li><strong data-i18n="inside.3.t">Career and business</strong><span data-i18n="inside.3.d">When to push, when to hold, and which months favour a change.</span></li>
+        <li><strong data-i18n="inside.4.t">Money and wealth</strong><span data-i18n="inside.4.d">Income windows, spending risk, and the months to sign or to wait.</span></li>
+        <li><strong data-i18n="inside.5.t">Love and relationships</strong><span data-i18n="inside.5.d">Good windows for meeting someone — and how to steady an existing bond.</span></li>
+        <li><strong data-i18n="inside.6.t">Moving, changing jobs, buying or selling property</strong><span data-i18n="inside.6.d">The months when a move or a deal is more likely to go your way.</span></li>
+        <li><strong data-i18n="inside.7.t">Health and caution periods</strong><span data-i18n="inside.7.d">Your low-energy windows and what to watch in body and mood.</span></li>
+        <li><strong data-i18n="inside.8.t">Good days</strong><span data-i18n="inside.8.d">The best dates in 2027 for big decisions, openings and launches.</span></li>
+        <li><strong data-i18n="inside.9.t">Your Lucky Gemstone / Crystal Guide</strong><span data-i18n="inside.9.d">Your Five Elements at a glance, with the gemstones and crystals that support the element your chart needs most.</span></li>
+        <li><strong data-i18n="inside.10.t">2027 minhwa phone wallpaper (9:16)</strong><span data-i18n="inside.10.d">A Korean folk-painting charm sized for your lock screen — a lucky image you see every day.</span></li>
+      </ul>
+      <div>
+        <div class="mock-row" aria-hidden="true">
+          <div class="mock mock-cover">
+            <span class="mc-top">2027</span>
+            <span class="mc-dw">丁未 · FIRE GOAT</span>
+            <span class="mc-title">K-SAJU<br>FORECAST</span>
+            <span class="mc-seal">福</span>
+            <span class="mc-foot">EHWAROUN · 30 PAGES</span>
+          </div>
+          <div class="mock mock-page mock-elements">
+            <span class="mp-kicker">FIVE ELEMENTS</span>
+            <div class="el-row"><span>木</span><i class="track"><b style="width:64%"></b></i></div>
+            <div class="el-row"><span>火</span><i class="track"><b style="width:48%"></b></i></div>
+            <div class="el-row"><span>土</span><i class="track"><b style="width:82%"></b></i></div>
+            <div class="el-row"><span>金</span><i class="track"><b style="width:35%"></b></i></div>
+            <div class="el-row"><span>水</span><i class="track"><b style="width:56%"></b></i></div>
+            <span class="mp-note">Your balance at a glance</span>
+          </div>
+          <div class="mock mock-page mock-month">
+            <span class="mp-kicker">2027 · MONTH 03</span>
+            <span class="mp-month">March</span>
+            <div class="score"><em>Career</em><i class="track"><b style="width:78%"></b></i></div>
+            <div class="score"><em>Money</em><i class="track"><b style="width:62%"></b></i></div>
+            <div class="score"><em>People</em><i class="track"><b style="width:70%"></b></i></div>
+            <div class="score"><em>Health</em><i class="track"><b style="width:54%"></b></i></div>
+            <div class="mp-lines"><span></span><span></span><span></span></div>
+            <span class="mp-note">Good days · Caution days</span>
+          </div>
+          <div class="phone-frame">
+            <div class="mock mock-talisman">
+              <svg class="mt-art" viewBox="0 0 180 320" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="90" cy="72" r="38" fill="#B8442F"/>
+                <circle cx="90" cy="72" r="47" fill="none" stroke="#A63A2E" stroke-width="2" opacity=".35"/>
+                <path d="M0 236 L44 176 L72 206 L108 148 L146 200 L180 168 V320 H0 Z" fill="#6B4E1E" opacity=".42"/>
+                <path d="M0 268 L40 224 L76 250 L120 206 L180 252 V320 H0 Z" fill="#3B2A12" opacity=".5"/>
+                <path d="M0 292 Q30 284 60 292 T120 292 T180 292" stroke="#F8F2E4" stroke-width="2" fill="none" opacity=".55"/>
+              </svg>
+              <span class="mt-kicker">MINHWA TALISMAN</span>
+              <span class="mt-dw">丁未</span>
+              <span class="mt-small">9 : 16 · LOCK SCREEN</span>
+              <span class="mt-seal">福</span>
+            </div>
+          </div>
+          <div class="mock mock-page mock-gem">
+            <span class="mp-kicker" data-i18n="gem.kicker">YOUR LUCKY GEMSTONE GUIDE</span>
+            <span class="mp-month" data-i18n="gem.title">Crystals for your Five Elements</span>
+            <div class="gem-grid">
+              <div class="gem"><b>木</b><i style="background:#4E8F6A"></i><span data-i18n="gem.1">Green Aventurine</span></div>
+              <div class="gem"><b>火</b><i style="background:#C9852F"></i><span data-i18n="gem.2">Citrine</span></div>
+              <div class="gem"><b>水</b><i style="background:#7C6BC4"></i><span data-i18n="gem.3">Amethyst</span></div>
+            </div>
+            <span class="mp-note" data-i18n="gem.note">Sample picks — yours are matched to your chart.</span>
+          </div>
+        </div>
+        <p class="preview-cap" data-i18n="inside.preview.talisman">Custom Korean Minhwa Talisman · 9:16 phone wallpaper (sample)</p>
+        <p class="preview-cap" data-i18n="inside.preview.caption">Sample layout — your report and talisman are made for your own chart.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── BUNDLE ───────── -->
+<section class="sec sec-navy" id="bundle">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" data-i18n="bundle.eyebrow">The bundle · 62 pages + talisman</span>
+      <h2 data-i18n="bundle.title">Inside the Full Lifetime + 2027 Bundle</h2>
+      <p data-i18n="bundle.lead">Everything in the 2027 Forecast — including your Lucky Gemstone Guide — plus the long view and a custom talisman for your lock screen.</p>
+    </div>
+    <div class="bundle-card">
+      <ul class="bundle-list">
+        <li><strong data-i18n="bundle.1.t">Lifetime Daeun report — 32 pages</strong><span data-i18n="bundle.1.d">Your 10-year luck cycles from youth to later life: which decades are golden, where the turning points fall, and how career, money, love, home and health shift across them.</span></li>
+        <li><strong data-i18n="bundle.2.t">2027 Forecast — 30 pages</strong><span data-i18n="bundle.2.d">The full year ahead, month by month.</span></li>
+        <li><strong data-i18n="bundle.3.t">Custom Korean Minhwa Talisman · 9:16 phone wallpaper</strong><span data-i18n="bundle.3.d">A Korean folk-painting (minhwa) talisman drawn around the element your chart needs most — tall 9:16, sized for your phone&#x27;s lock screen. A lucky charm you see every time you pick up your phone.</span></li>
+        <li><strong data-i18n="bundle.4.t">Your Lucky Gemstone / Crystal Guide</strong><span data-i18n="bundle.4.d">A Five Elements reading with the gemstones and crystals that support your chart&#x27;s weak element — and simple ways to keep them close in daily life.</span></li>
+      </ul>
+      <div class="stats">
+        <div class="stat"><strong data-i18n="bundle.stat1.n">62</strong><span data-i18n="bundle.stat1.l">pages PDF</span></div>
+        <div class="stat"><strong data-i18n="bundle.stat2.n">9:16</strong><span data-i18n="bundle.stat2.l">talisman wallpaper</span></div>
+        <div class="stat"><strong data-i18n="bundle.stat3.n">24h</strong><span data-i18n="bundle.stat3.l">by email</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── PLANS / PAYPAL ───────── -->
+<section class="sec" id="plans">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" data-i18n="plans.eyebrow">Readings and prices</span>
+      <h2 data-i18n="plans.title">Choose your reading</h2>
+      <p data-i18n="plans.lead">One payment, one email — no subscription, no app. Both readings include your Lucky Gemstone Guide.</p>
+    </div>
+    <div class="plans">
+
+      <article class="plan">
+        <span class="plan-badge" data-i18n="plan1.badge">Launch Special</span>
+        <h3 class="plan-name" data-i18n="plan1.name">2027 K-Saju Forecast</h3>
+        <div class="plan-price"><strong data-i18n="plan1.price">$19</strong><span data-i18n="plan1.unit">USD · one-time</span></div>
+        <p class="plan-tag" data-i18n="plan1.tag">The year ahead, month by month.</p>
+        <ul>
+          <li data-i18n="plan1.f1">30-page personal PDF</li>
+          <li data-i18n="plan1.f2">2027 丁未 flow and 12 monthly readings</li>
+          <li data-i18n="plan1.f3">Career · money · love · moving · job change · property</li>
+          <li data-i18n="plan1.f4">Health and caution periods · good days</li>
+          <li data-i18n="plan1.f5">Your Lucky Gemstone / Crystal Guide</li>
+          <li data-i18n="plan1.f6">2027 minhwa phone wallpaper (9:16)</li>
+          <li data-i18n="plan1.f7">Delivered by email within 24 hours</li>
+        </ul>
+        <!-- ▼ $19 PayPal 결제 링크 (뒷부분의 JRD26K9ECKBXU를 실제 링크 ID로 바꾸기) -->
+        <a class="btn btn-gold btn-block" href="https://www.paypal.com/ncp/payment/JRD26K9ECKBXU" target="_blank" rel="noopener" data-i18n="plan1.btn">Pay $19 with PayPal</a>
+        <p class="plan-note" data-i18n="plan1.note">PayPal account or any credit / debit card</p>
+      </article>
+
+      <article class="plan featured">
+        <span class="plan-badge" data-i18n="plan2.badge">Launch Special · Full bundle</span>
+        <h3 class="plan-name" data-i18n="plan2.name">Full Lifetime + 2027 Bundle</h3>
+        <div class="plan-price"><strong data-i18n="plan2.price">$29</strong><span data-i18n="plan2.unit">USD · one-time</span></div>
+        <p class="plan-tag" data-i18n="plan2.tag">62 pages + a custom talisman for your lock screen.</p>
+        <ul>
+          <li data-i18n="plan2.f1">Everything in the 2027 Forecast (30 pages)</li>
+          <li data-i18n="plan2.f2">+ Lifetime Daeun report (32 pages)</li>
+          <li data-i18n="plan2.f3">Your 10-year luck cycles, decade by decade</li>
+          <li data-i18n="plan2.f4">Golden decades and turning points in every area of life</li>
+          <li data-i18n="plan2.f5">+ Custom Korean Minhwa Talisman · 9:16 phone wallpaper</li>
+          <li data-i18n="plan2.f6">Drawn for your Five Elements — set it straight on your lock screen</li>
+          <li data-i18n="plan2.f7">Delivered by email within 24 hours</li>
+        </ul>
+        <!-- ▼ $29 PayPal 결제 링크 (뒷부분의 ZVJFY8PHRQJZS를 실제 링크 ID로 바꾸기) -->
+        <a class="btn btn-gold btn-block" href="https://www.paypal.com/ncp/payment/ZVJFY8PHRQJZS" target="_blank" rel="noopener" data-i18n="plan2.btn">Pay $29 with PayPal</a>
+        <p class="plan-note" data-i18n="plan2.note">PayPal account or any credit / debit card</p>
+      </article>
+
+    </div>
+    <p class="plans-secure" data-i18n="plans.secure">Secure checkout on PayPal. You will receive a PayPal receipt immediately after payment — keep it.</p>
+  </div>
+</section>
+
+<!-- ───────── HOW TO ORDER ───────── -->
+<section class="sec sec-alt" id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" data-i18n="how.eyebrow">Order in 3 steps</span>
+      <h2 data-i18n="how.title">How to order — 3 simple steps</h2>
+      <p data-i18n="how.lead">From payment to your inbox: usually the same day, always within 24 hours.</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <span class="step-num">01</span>
+        <h3 data-i18n="how.1.t">Pay with PayPal</h3>
+        <p data-i18n="how.1.d">Tap $19 or $29 above. Pay with a PayPal account or any credit / debit card.</p>
+      </article>
+      <article class="step">
+        <span class="step-num">02</span>
+        <h3 data-i18n="how.2.t">Send your birth details</h3>
+        <p data-i18n="how.2.d">A 1-minute form: date and time of birth, gender, birth city, solar or lunar date, and the email where your report should arrive.</p>
+        <!-- ▼ 생년월일시 입력 구글 폼 주소 -->
+        <a class="btn btn-navy btn-block" href="https://docs.google.com/forms/d/e/1FAIpQLSeid2ETcISk-MVQSoZhTwl1KBrSVcgNP2oSK5ldZrbd5GV4Aw/viewform" target="_blank" rel="noopener" data-i18n="how.2.btn">Open the birth-details form</a>
+        <p class="step-note" data-i18n="how.2.note">Have your PayPal receipt number ready — it helps us match your order.</p>
+      </article>
+      <article class="step">
+        <span class="step-num">03</span>
+        <h3 data-i18n="how.3.t">Receive your report within 24 hours</h3>
+        <p data-i18n="how.3.d">Your personal PDF arrives by email — and with the bundle, your custom minhwa talisman as a 9:16 phone wallpaper. Each report is checked by the master before it is sent.</p>
+      </article>
+    </div>
+    <p class="how-help"><a href="https://docs.google.com/forms/d/e/1FAIpQLSeid2ETcISk-MVQSoZhTwl1KBrSVcgNP2oSK5ldZrbd5GV4Aw/viewform" target="_blank" rel="noopener" data-i18n="how.help">Already paid? Fill in the birth-details form →</a></p>
+
+    <div class="prepare">
+      <h3 data-i18n="prepare.title">What to prepare before you order</h3>
+      <ul class="chips">
+        <li data-i18n="prepare.1">Birth date — year, month, day</li>
+        <li data-i18n="prepare.2">Birth time — hour and minute (a good guess is fine)</li>
+        <li data-i18n="prepare.3">Gender</li>
+        <li data-i18n="prepare.4">Birth city / country</li>
+        <li data-i18n="prepare.5">Solar or lunar calendar date</li>
+        <li data-i18n="prepare.6">Email address for delivery</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── MASTER ───────── -->
+<section class="sec sec-navy" id="about">
+  <div class="wrap">
+    <div class="master-grid">
+      <div class="master-copy">
+        <span class="eyebrow" data-i18n="master.eyebrow">The master</span>
+        <h2 data-i18n="master.title" style="font-size:clamp(26px,4.4vw,38px);color:#FBF6EA;margin:12px 0 0">The master behind the report</h2>
+        <p data-i18n="master.lead" style="font-family:var(--serif);font-size:19px;color:var(--gold-2)">Ehwa — the saju reader of Jeonpo, Busan.</p>
+        <p data-i18n="master.p1">Ehwaroun (이화로운) is the name of Master Ehwa’s saju and tarot practice in Busan, Korea. Guests come to the salon near Jeonpo Station for in-person readings, and her channel ‘이화 사주보는언니’ (Ehwa, the Saju Unnie) shares everyday saju in a warm, sisterly voice.</p>
+        <p data-i18n="master.p2">These reports are the same kind of reading she gives across the table — written down page by page so you can keep it, reread it, and check back each month.</p>
+        <p data-i18n="master.p3">Readings are for guidance and reflection — a map, not a fixed fate.</p>
+        <ul class="master-facts">
+          <li data-i18n="master.fact1">Jeonpo Station area, Busan, Korea</li>
+          <li data-i18n="master.fact2">13:00–20:00 KST · by reservation</li>
+          <li data-i18n="master.fact3">Reports in English, 简体中文, 한국어</li>
+        </ul>
+      </div>
+      <figure class="quote-card">
+        <blockquote data-i18n="master.quote">“A saju reading is a map, not a fixed fate.”</blockquote>
+        <figcaption>— Master Ehwa · Busan, Korea</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── FAQ ───────── -->
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow" data-i18n="faq.eyebrow">Good to know</span>
+      <h2 data-i18n="faq.title">Questions</h2>
+    </div>
+    <div class="faq">
+      <details open><summary><span data-i18n="faq.q1">What if I don’t know my exact birth time?</span></summary><p data-i18n="faq.a1">Send your best estimate and mark it as ‘not sure’. We will read the chart with the time pillar noted as provisional — your year, month and day pillars are still accurate.</p></details>
+      <details><summary><span data-i18n="faq.q2">My birthday is a lunar date. Is that OK?</span></summary><p data-i18n="faq.a2">Yes. Choose ‘lunar’ in the form and write the date as it is recorded in your family, including a leap month if there was one. We convert everything when we calculate your chart.</p></details>
+      <details><summary><span data-i18n="faq.q3">I live outside Korea. Which time zone do I use?</span></summary><p data-i18n="faq.a3">Write the birth time and city exactly as recorded where you were born. We convert it to Korean Standard Time to calculate your chart.</p></details>
+      <details><summary><span data-i18n="faq.q4">What language will my report be in?</span></summary><p data-i18n="faq.a4">English, 简体中文 or 한국어 — choose your language in the birth-details form.</p></details>
+      <details><summary><span data-i18n="faq.q5">How does the report arrive?</span></summary><p data-i18n="faq.a5">As a PDF by email, within 24 hours of receiving your birth details. The bundle adds your custom minhwa talisman as a 9:16 PNG for your phone wallpaper, and every report includes your Lucky Gemstone Guide.</p></details>
+      <details><summary><span data-i18n="faq.q6">What is the minhwa talisman?</span></summary><p data-i18n="faq.a6">A Korean folk-painting (minhwa) style talisman drawn around the element your chart needs most, in a tall 9:16 frame made for your phone&#x27;s lock screen. It comes as a PNG in the $29 bundle — a lucky charm and a wallpaper in one.</p></details>
+      <details><summary><span data-i18n="faq.q7">Is my birth information private?</span></summary><p data-i18n="faq.a7">Your birth details are used only to prepare your reading. They are never shared or published.</p></details>
+      <details><summary><span data-i18n="faq.q8">Can I ask a question before ordering?</span></summary><p data-i18n="faq.a8">Of course. Email us and we will reply as soon as we can.</p></details>
+      <details><summary><span data-i18n="faq.q9">What is the Lucky Gemstone / Crystal Guide?</span></summary><p data-i18n="faq.a9">We read your Five Elements balance from your chart and recommend gemstones and crystals for the element it needs most, with simple ways to keep them close in daily life. It is included in both readings.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ───────── CONTACT ───────── -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 data-i18n="contact.title">Ready to see your 2027?</h2>
+    <p class="contact-lead" data-i18n="contact.lead">One chart, one master, one honest read of the year ahead.</p>
+    <div class="contact-btns">
+      <a class="btn btn-gold" href="https://www.paypal.com/ncp/payment/JRD26K9ECKBXU" target="_blank" rel="noopener" data-i18n="contact.btn1">2027 Forecast · $19</a>
+      <a class="btn btn-navy" href="https://www.paypal.com/ncp/payment/ZVJFY8PHRQJZS" target="_blank" rel="noopener" data-i18n="contact.btn2">Lifetime + 2027 Bundle · $29</a>
+    </div>
+    <p class="contact-mail"><span data-i18n="contact.mail">Questions?</span> <a href="mailto:ehwa119.saju@gmail.com">ehwa119.saju@gmail.com</a></p>
+  </div>
+</section>
+
+<!-- ───────── FOOTER ───────── -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <strong class="f-brand">EHWAROUN</strong>
+        <p data-i18n="footer.tagline">K-Saju by a real Busan master</p>
+        <p data-i18n="footer.location">Jeonpo Station area, Busan, Korea · 13:00–20:00 KST (by reservation)</p>
+      </div>
+      <div>
+        <div class="foot-links">
+          <span class="foot-soon" data-i18n="footer.threads">Threads — opening soon</span>
+          <a href="https://www.instagram.com/119_saju/" target="_blank" rel="noopener">Instagram @119_saju</a>
+          <a href="mailto:ehwa119.saju@gmail.com">ehwa119.saju@gmail.com</a>
+        </div>
+      </div>
+      <div>
+        <p data-i18n="footer.privacy">Privacy: birth details are used only to prepare your reading.</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span data-i18n="footer.rights">© 2026 Ehwaroun. Readings are for guidance and reflection.</span>
+      <span>2027 丁未 · K-Saju</span>
+    </div>
+  </div>
+</footer>
+
+<!-- mobile sticky bar -->
+<div class="mobile-bar" role="navigation" aria-label="Prices">
+  <a href="#plans"><small data-i18n="bar.p1">2027 Forecast</small><strong>$19</strong></a>
+  <a class="mb-gold" href="#plans"><small data-i18n="bar.p2">Lifetime + 2027</small><strong>$29</strong></a>
+</div>
+
+<script>
+window.KSAJU_I18N = {"en":{"meta.title":"2027 K-Saju Forecast & Lifetime Reading | Ehwaroun, Busan","meta.desc":"A personal 2027 saju (BaZi) reading written by a real master at our storefront in Busan, Korea. 30-page PDF with a Lucky Gemstone Guide for $19, or the 62-page lifetime + 2027 bundle with a Custom Korean Minhwa Talisman as a 9:16 phone wallpaper for $29.","nav.plans":"Readings","nav.how":"How it works","nav.about":"The Master","nav.faq":"FAQ","brand.sub":"K-Saju by a Real Busan Master","draft.bar":"DRAFT PREVIEW — payment and form links are not connected yet. Replace the YOUR_… placeholders before sharing.","hero.eyebrow":"K-Saju · Busan, Korea · A real storefront in Jeonpo","hero.title":"Your 2027, written by a real Busan saju master.","hero.launch":"Launch Special · 2027 Forecast $19 · Lifetime + 2027 Bundle $29","hero.lead":"A 30-page personal 2027 forecast with your own Lucky Gemstone / Crystal Guide — or the 62-page lifetime + 2027 bundle that adds a Custom Korean Minhwa Talisman, drawn for your chart as a 9:16 phone wallpaper. Every chart is read by hand at our storefront near Jeonpo Station, Busan.","hero.cta1":"See the two readings","hero.cta2":"How it works","hero.badge1":"Real storefront in Busan","hero.badge2":"Lucky Gemstone / Crystal Guide included","hero.badge3":"Minhwa talisman 9:16 phone wallpaper ($29 bundle)","hero.badge4":"PDF by email in 24 hours","hero.note":"2027 丁未 · The Year of the Fire Goat","hero.pick1.k":"IN THE $29 BUNDLE","hero.pick1.t":"Custom Korean Minhwa Talisman · 9:16 Phone Wallpaper","hero.pick1.d":"A Korean folk-painting charm drawn for your chart — set it straight on your lock screen.","hero.pick2.k":"IN EVERY REPORT","hero.pick2.t":"Your Lucky Gemstone / Crystal Guide","hero.pick2.d":"Gemstones and crystals picked from your Five Elements — what to keep close, and why.","trust.1.t":"Read by hand","trust.1.d":"At our table in Busan, not auto-generated","trust.2.t":"Lucky Gemstone Guide","trust.2.d":"Crystals picked for your Five Elements","trust.3.t":"Minhwa talisman · 9:16","trust.3.d":"Custom phone wallpaper in the bundle","trust.4.t":"24 hours","trust.4.d":"PDF by email in 24 hours","why.eyebrow":"Why it is different","why.title":"Why it isn’t just another automatic fortune report","why.lead":"There are plenty of websites that turn a birth date into a paragraph. This is different — it comes from a working saju practice with a door, a table and real people who sit across from it.","why.1.t":"A real storefront in Busan","why.1.d":"Ehwaroun is a saju and tarot salon near Jeonpo Station, Busan — open 13:00–20:00 by reservation. The same master who reads for guests at the table writes your report.","why.2.t":"Your own chart, calculated carefully","why.2.d":"Four Pillars (八字) from your exact birth date, time and city, with your Five Elements balance, 10-year luck cycles and a 2027 monthly flow aligned to the 24 solar terms.","why.3.t":"Written for real decisions","why.3.d":"Career, money, love, moving home, changing jobs, buying or selling property, health and caution periods — in plain language you can act on, not riddles.","why.4.t":"A minhwa phone wallpaper + a gemstone guide","why.4.d":"The $29 bundle adds a Korean folk-painting talisman in 9:16, drawn for your lock screen. Every report also includes a Lucky Gemstone / Crystal Guide built from your Five Elements.","inside.eyebrow":"Inside the report · 30 pages","inside.title":"Inside the 2027 Forecast","inside.lead":"Every page is built around your chart — not a generic horoscope.","inside.1.t":"2027 丁未 — the year at a glance","inside.1.d":"The overall tone of the Fire Goat year for you: what it opens and what it asks.","inside.2.t":"Twelve monthly pages","inside.2.d":"One page for each month of 2027, with scores for career, money, people and health.","inside.3.t":"Career and business","inside.3.d":"When to push, when to hold, and which months favour a change.","inside.4.t":"Money and wealth","inside.4.d":"Income windows, spending risk, and the months to sign or to wait.","inside.5.t":"Love and relationships","inside.5.d":"Good windows for meeting someone — and how to steady an existing bond.","inside.6.t":"Moving, changing jobs, buying or selling property","inside.6.d":"The months when a move or a deal is more likely to go your way.","inside.7.t":"Health and caution periods","inside.7.d":"Your low-energy windows and what to watch in body and mood.","inside.8.t":"Good days","inside.8.d":"The best dates in 2027 for big decisions, openings and launches.","inside.9.t":"Your Lucky Gemstone / Crystal Guide","inside.9.d":"Your Five Elements at a glance, with the gemstones and crystals that support the element your chart needs most.","inside.10.t":"2027 minhwa phone wallpaper (9:16)","inside.10.d":"A Korean folk-painting charm sized for your lock screen — a lucky image you see every day.","inside.preview.caption":"Sample layout — your report and talisman are made for your own chart.","inside.preview.talisman":"Custom Korean Minhwa Talisman · 9:16 phone wallpaper (sample)","gem.kicker":"YOUR LUCKY GEMSTONE GUIDE","gem.title":"Crystals for your Five Elements","gem.1":"Green Aventurine","gem.2":"Citrine","gem.3":"Amethyst","gem.note":"Sample picks — yours are matched to your chart.","bundle.eyebrow":"The bundle · 62 pages + talisman","bundle.title":"Inside the Full Lifetime + 2027 Bundle","bundle.lead":"Everything in the 2027 Forecast — including your Lucky Gemstone Guide — plus the long view and a custom talisman for your lock screen.","bundle.1.t":"Lifetime Daeun report — 32 pages","bundle.1.d":"Your 10-year luck cycles from youth to later life: which decades are golden, where the turning points fall, and how career, money, love, home and health shift across them.","bundle.2.t":"2027 Forecast — 30 pages","bundle.2.d":"The full year ahead, month by month.","bundle.3.t":"Custom Korean Minhwa Talisman · 9:16 phone wallpaper","bundle.3.d":"A Korean folk-painting (minhwa) talisman drawn around the element your chart needs most — tall 9:16, sized for your phone's lock screen. A lucky charm you see every time you pick up your phone.","bundle.4.t":"Your Lucky Gemstone / Crystal Guide","bundle.4.d":"A Five Elements reading with the gemstones and crystals that support your chart's weak element — and simple ways to keep them close in daily life.","bundle.stat1.n":"62","bundle.stat1.l":"pages PDF","bundle.stat2.n":"9:16","bundle.stat2.l":"talisman wallpaper","bundle.stat3.n":"24h","bundle.stat3.l":"by email","plans.eyebrow":"Readings and prices","plans.title":"Choose your reading","plans.lead":"One payment, one email — no subscription, no app. Both readings include your Lucky Gemstone Guide.","plan1.badge":"Launch Special","plan1.name":"2027 K-Saju Forecast","plan1.price":"$19","plan1.unit":"USD · one-time","plan1.tag":"The year ahead, month by month.","plan1.f1":"30-page personal PDF","plan1.f2":"2027 丁未 flow and 12 monthly readings","plan1.f3":"Career · money · love · moving · job change · property","plan1.f4":"Health and caution periods · good days","plan1.f5":"Your Lucky Gemstone / Crystal Guide","plan1.f6":"2027 minhwa phone wallpaper (9:16)","plan1.f7":"Delivered by email within 24 hours","plan1.btn":"Pay $19 with PayPal","plan1.note":"PayPal account or any credit / debit card","plan2.badge":"Launch Special · Full bundle","plan2.name":"Full Lifetime + 2027 Bundle","plan2.price":"$29","plan2.unit":"USD · one-time","plan2.tag":"62 pages + a custom talisman for your lock screen.","plan2.f1":"Everything in the 2027 Forecast (30 pages)","plan2.f2":"+ Lifetime Daeun report (32 pages)","plan2.f3":"Your 10-year luck cycles, decade by decade","plan2.f4":"Golden decades and turning points in every area of life","plan2.f5":"+ Custom Korean Minhwa Talisman · 9:16 phone wallpaper","plan2.f6":"Drawn for your Five Elements — set it straight on your lock screen","plan2.f7":"Delivered by email within 24 hours","plan2.btn":"Pay $29 with PayPal","plan2.note":"PayPal account or any credit / debit card","plans.secure":"Secure checkout on PayPal. You will receive a PayPal receipt immediately after payment — keep it.","how.eyebrow":"Order in 3 steps","how.title":"How to order — 3 simple steps","how.lead":"From payment to your inbox: usually the same day, always within 24 hours.","how.1.t":"Pay with PayPal","how.1.d":"Tap $19 or $29 above. Pay with a PayPal account or any credit / debit card.","how.2.t":"Send your birth details","how.2.d":"A 1-minute form: date and time of birth, gender, birth city, solar or lunar date, and the email where your report should arrive.","how.2.btn":"Open the birth-details form","how.2.note":"Have your PayPal receipt number ready — it helps us match your order.","how.3.t":"Receive your report within 24 hours","how.3.d":"Your personal PDF arrives by email — and with the bundle, your custom minhwa talisman as a 9:16 phone wallpaper. Each report is checked by the master before it is sent.","how.help":"Already paid? Fill in the birth-details form →","prepare.title":"What to prepare before you order","prepare.1":"Birth date — year, month, day","prepare.2":"Birth time — hour and minute (a good guess is fine)","prepare.3":"Gender","prepare.4":"Birth city / country","prepare.5":"Solar or lunar calendar date","prepare.6":"Email address for delivery","master.eyebrow":"The master","master.title":"The master behind the report","master.lead":"Ehwa — the saju reader of Jeonpo, Busan.","master.p1":"Ehwaroun (이화로운) is the name of Master Ehwa’s saju and tarot practice in Busan, Korea. Guests come to the salon near Jeonpo Station for in-person readings, and her channel ‘이화 사주보는언니’ (Ehwa, the Saju Unnie) shares everyday saju in a warm, sisterly voice.","master.p2":"These reports are the same kind of reading she gives across the table — written down page by page so you can keep it, reread it, and check back each month.","master.p3":"Readings are for guidance and reflection — a map, not a fixed fate.","master.quote":"“A saju reading is a map, not a fixed fate.”","master.fact1":"Jeonpo Station area, Busan, Korea","master.fact2":"13:00–20:00 KST · by reservation","master.fact3":"Reports in English, 简体中文, 한국어","faq.eyebrow":"Good to know","faq.title":"Questions","faq.q1":"What if I don’t know my exact birth time?","faq.a1":"Send your best estimate and mark it as ‘not sure’. We will read the chart with the time pillar noted as provisional — your year, month and day pillars are still accurate.","faq.q2":"My birthday is a lunar date. Is that OK?","faq.a2":"Yes. Choose ‘lunar’ in the form and write the date as it is recorded in your family, including a leap month if there was one. We convert everything when we calculate your chart.","faq.q3":"I live outside Korea. Which time zone do I use?","faq.a3":"Write the birth time and city exactly as recorded where you were born. We convert it to Korean Standard Time to calculate your chart.","faq.q4":"What language will my report be in?","faq.a4":"English, 简体中文 or 한국어 — choose your language in the birth-details form.","faq.q5":"How does the report arrive?","faq.a5":"As a PDF by email, within 24 hours of receiving your birth details. The bundle adds your custom minhwa talisman as a 9:16 PNG for your phone wallpaper, and every report includes your Lucky Gemstone Guide.","faq.q6":"What is the minhwa talisman?","faq.a6":"A Korean folk-painting (minhwa) style talisman drawn around the element your chart needs most, in a tall 9:16 frame made for your phone's lock screen. It comes as a PNG in the $29 bundle — a lucky charm and a wallpaper in one.","faq.q7":"Is my birth information private?","faq.a7":"Your birth details are used only to prepare your reading. They are never shared or published.","faq.q8":"Can I ask a question before ordering?","faq.a8":"Of course. Email us and we will reply as soon as we can.","faq.q9":"What is the Lucky Gemstone / Crystal Guide?","faq.a9":"We read your Five Elements balance from your chart and recommend gemstones and crystals for the element it needs most, with simple ways to keep them close in daily life. It is included in both readings.","contact.title":"Ready to see your 2027?","contact.lead":"One chart, one master, one honest read of the year ahead.","contact.btn1":"2027 Forecast · $19","contact.btn2":"Lifetime + 2027 Bundle · $29","contact.mail":"Questions?","footer.tagline":"K-Saju by a real Busan master","footer.location":"Jeonpo Station area, Busan, Korea · 13:00–20:00 KST (by reservation)","footer.threads":"Threads — opening soon","footer.privacy":"Privacy: birth details are used only to prepare your reading.","footer.rights":"© 2026 Ehwaroun. Readings are for guidance and reflection.","bar.p1":"2027 Forecast","bar.p2":"Lifetime + 2027"},"zh":{"meta.title":"2027 K-Saju 八字运势报告｜釜山真实命理师 Ehwaroun","meta.desc":"由韩国釜山实体店命理师亲手撰写的个人 2027 八字运势 PDF。30 页 $19，含专属幸运水晶指南；62 页人生大运＋2027 合订本 $29，另附定制韩国民画符 9:16 手机壁纸。","nav.plans":"报告与价格","nav.how":"订购流程","nav.about":"命理师","nav.faq":"常见问题","brand.sub":"釜山真实命理师 K-Saju","draft.bar":"草稿预览 — 付款链接和表单链接尚未连接。分享前请替换 YOUR_… 占位符。","hero.eyebrow":"K-SAJU · 韩国釜山 · 全浦站旁实体店","hero.title":"你的 2027，由釜山真实命理师亲笔批算。","hero.launch":"首发特惠 · 2027 运势报告 $19 · 人生大运＋2027 合订本 $29","hero.lead":"30 页个人 2027 运势报告，附属于你的幸运水晶指南；或 62 页人生大运＋2027 合订本，再加一张依你八字而画、可直接当 9:16 手机壁纸的定制韩国民画符。每一份八字都在釜山全浦站旁的实体店里亲笔批写。","hero.cta1":"查看两种报告","hero.cta2":"订购流程","hero.badge1":"釜山真实实体店","hero.badge2":"含专属幸运水晶指南","hero.badge3":"民画符 9:16 手机壁纸（$29 合订本）","hero.badge4":"24 小时内邮件发送 PDF","hero.note":"2027 丁未 · 火羊年","hero.pick1.k":"含于 $29 合订本","hero.pick1.t":"定制韩国民画符 · 9:16 手机壁纸","hero.pick1.d":"依你的八字而画的民画护符——直接设为锁屏壁纸。","hero.pick2.k":"每份报告均含","hero.pick2.t":"专属幸运水晶指南","hero.pick2.d":"依你的五行挑选的宝石与水晶——该随身带什么、为什么。","trust.1.t":"亲笔批算","trust.1.d":"在釜山的桌前写成，不是自动生成","trust.2.t":"幸运水晶指南","trust.2.d":"依你的五行挑选水晶","trust.3.t":"民画符 · 9:16","trust.3.d":"合订本附定制手机壁纸","trust.4.t":"24 小时","trust.4.d":"24 小时内邮件发送 PDF","why.eyebrow":"为什么不一样","why.title":"为什么它和普通的自动运势报告不同","why.lead":"把生日变成一段话的网站到处都是。这不一样——它来自一家有门有桌、真人坐在对面批算的命理馆。","why.1.t":"釜山的真实实体店","why.1.d":"Ehwaroun 是位于釜山全浦站附近的八字与塔罗馆，13:00–20:00 预约制营业。为你写报告的，就是坐在桌前为客人批命的那位命理师。","why.2.t":"认真排出的你的八字","why.2.d":"依你的出生年月日时与出生城市排出八字，看五行强弱、十年大运，并按 24 节气排出 2027 年的逐月运势。","why.3.t":"为真实决定而写","why.3.d":"事业、钱财、感情、搬家、换工作、买卖房产、健康与需谨慎的时期——用看得懂的话写出来，能拿来用，不是谜语。","why.4.t":"民画手机壁纸＋水晶指南","why.4.d":"$29 合订本附一张 9:16 的韩国民画风符，专为你的锁屏而作。每份报告还包含依五行而写的幸运水晶指南。","inside.eyebrow":"报告内容 · 30 页","inside.title":"2027 运势报告里有什么","inside.lead":"每一页都围绕你的八字而写，不是通用星座运势。","inside.1.t":"2027 丁未 · 全年总览","inside.1.d":"火羊年对你意味着什么：打开什么，又要求什么。","inside.2.t":"十二个月逐月详批","inside.2.d":"2027 年每个月一页——事业、钱财、人际、健康四项评分。","inside.3.t":"事业与生意","inside.3.d":"何时该进、何时该守，哪几个月适合变动。","inside.4.t":"钱财与收入","inside.4.d":"收入窗口、破财风险，哪几个月适合签约或等待。","inside.5.t":"感情与人际","inside.5.d":"遇见缘分的窗口期，以及如何让现有的关系更稳。","inside.6.t":"搬家 · 换工作 · 买卖房产","inside.6.d":"哪几个月搬家或交易更容易顺你的意。","inside.7.t":"健康与需谨慎时期","inside.7.d":"精力低谷的月份，以及身体和情绪上该留意什么。","inside.8.t":"吉日","inside.8.d":"2027 年里适合做大决定、开业、启动的吉日。","inside.9.t":"专属幸运水晶指南","inside.9.d":"一眼看清你的五行，并推荐补足你所缺五行的宝石与水晶。","inside.10.t":"2027 民画手机壁纸（9:16）","inside.10.d":"9:16 韩国民画风开运图，锁屏尺寸，每天都能看见。","inside.preview.caption":"版式示例——你的报告与符都会依你的八字单独制作。","inside.preview.talisman":"定制韩国民画符 · 9:16 手机壁纸（示例）","gem.kicker":"专属幸运水晶指南","gem.title":"依五行挑选的水晶","gem.1":"绿东陵玉","gem.2":"黄水晶","gem.3":"紫水晶","gem.note":"推荐示例——你的会依八字单独匹配。","bundle.eyebrow":"合订本 · 62 页＋符","bundle.title":"人生大运＋2027 合订本里有什么","bundle.lead":"包含 2027 运势报告的全部内容（含专属幸运水晶指南），再加一份长远的人生大运，以及为你锁屏而作的定制符。","bundle.1.t":"人生大运报告 · 32 页","bundle.1.d":"从少年到晚年的每十年大运：哪几个十年是黄金期，转折点落在哪里，事业、钱财、感情、家庭与健康如何随之变化。","bundle.2.t":"2027 运势报告 · 30 页","bundle.2.d":"完整的一年，逐月来看。","bundle.3.t":"定制韩国民画符 · 9:16 手机壁纸","bundle.3.d":"依你的八字最需要的五行而画的韩国民画风符——9:16 竖版，正好做手机锁屏。每次拿起手机都能看见的开运符。","bundle.4.t":"专属幸运水晶指南","bundle.4.d":"五行解读，并建议补足你八字弱项五行的宝石与水晶，以及在日常生活中简单的使用方式。","bundle.stat1.n":"62","bundle.stat1.l":"页 PDF","bundle.stat2.n":"9:16","bundle.stat2.l":"民画符壁纸","bundle.stat3.n":"24h","bundle.stat3.l":"邮件送达","plans.eyebrow":"报告与价格","plans.title":"选择你的报告","plans.lead":"一次付款，一封邮件——没有订阅，不用装 App。两种报告都含幸运水晶指南。","plan1.badge":"首发特惠","plan1.name":"2027 K-Saju 八字运势报告","plan1.price":"$19","plan1.unit":"美元 · 一次性","plan1.tag":"看清这一年，逐月来看。","plan1.f1":"30 页个人 PDF","plan1.f2":"2027 丁未年总览 ＋ 12 个月逐月详批","plan1.f3":"事业 · 钱财 · 感情 · 搬家 · 换工作 · 房产","plan1.f4":"健康与需谨慎时期 · 吉日","plan1.f5":"专属幸运水晶指南","plan1.f6":"2027 民画手机壁纸（9:16）","plan1.f7":"24 小时内邮件送达","plan1.btn":"用 PayPal 支付 $19","plan1.note":"可用 PayPal 账户或任意信用卡/借记卡","plan2.badge":"首发特惠 · 完整合订本","plan2.name":"人生大运＋2027 合订本","plan2.price":"$29","plan2.unit":"美元 · 一次性","plan2.tag":"62 页 ＋ 为你锁屏而作的定制符。","plan2.f1":"包含 2027 运势报告（30 页）全部内容","plan2.f2":"＋ 人生大运报告（32 页）","plan2.f3":"每十年一个大运，逐段解读","plan2.f4":"人生各领域的高峰十年与转折点","plan2.f5":"＋ 定制韩国民画符 · 9:16 手机壁纸","plan2.f6":"依你的五行而作——直接设为锁屏壁纸","plan2.f7":"24 小时内邮件送达","plan2.btn":"用 PayPal 支付 $29","plan2.note":"可用 PayPal 账户或任意信用卡/借记卡","plans.secure":"在 PayPal 安全结账。付款后你会立即收到 PayPal 收据——请保留。","how.eyebrow":"简单 3 步","how.title":"订购流程 — 简单 3 步","how.lead":"从付款到收到报告：通常当天，最迟 24 小时内。","how.1.t":"用 PayPal 付款","how.1.d":"点上面的 $19 或 $29。用 PayPal 账户或任意信用卡/借记卡支付。","how.2.t":"填写出生资料","how.2.d":"1 分钟表单：出生年月日时、性别、出生城市、阳历或农历，以及接收报告的邮箱。","how.2.btn":"打开出生资料表单","how.2.note":"请准备好 PayPal 收据编号——方便我们核对你的订单。","how.3.t":"24 小时内收到报告","how.3.d":"个人 PDF 会发到你的邮箱；合订本还附 9:16 手机壁纸版的定制民画符。每份报告发出前都由命理师亲自检查。","how.help":"已经付款？填写出生资料表单 →","prepare.title":"下单前请准备好","prepare.1":"出生日期 — 年、月、日","prepare.2":"出生时间 — 时、分（记得大概也可以）","prepare.3":"性别","prepare.4":"出生城市 / 国家","prepare.5":"阳历还是农历","prepare.6":"接收报告的邮箱","master.eyebrow":"命理师","master.title":"撰写报告的命理师","master.lead":"Ehwa — 釜山全浦的八字命理师。","master.p1":"Ehwaroun（이화로운）是 Ehwa 命理师在韩国釜山经营八字与塔罗馆的名字。客人们会来到全浦站附近的小馆做面对面批算，她的频道「이화 사주보는언니」（Ehwa，看八字的姐姐）则以温暖亲切的口吻分享日常八字。","master.p2":"这些报告，就是她在桌前为客人批算的那种解读——只是逐页写下来，让你可以保存、重读，每个月回头对照。","master.p3":"命理只作参考与自省——它是一张地图，不是写死的命。","master.quote":"「八字是一张地图，不是写死的命。」","master.fact1":"韩国釜山 · 全浦站附近","master.fact2":"韩国时间 13:00–20:00 · 预约制","master.fact3":"报告可用英语、简体中文、韩语","faq.eyebrow":"常见问题","faq.title":"常见问题","faq.q1":"不知道准确的出生时间怎么办？","faq.a1":"填你的最佳估计，并注明「不确定」。我们会把时柱标为暂定——年柱、月柱、日柱依然准确。","faq.q2":"我的生日是农历，可以吗？","faq.a2":"可以。在表单里选「农历」，照家里记录的日期填写，有闰月也请注明。排盘时我们会统一换算。","faq.q3":"我不住在韩国，用哪个时区？","faq.a3":"照出生地记录的出生时间与城市填写就好。排盘时我们会换算成韩国标准时间。","faq.q4":"报告是什么语言？","faq.a4":"英语、简体中文或韩语——在出生资料表单里选择即可。","faq.q5":"报告怎么送达？","faq.a5":"以 PDF 形式通过邮件发送，收到出生资料后 24 小时内送达。合订本另附 9:16 PNG 定制民画符作手机壁纸，每份报告都含幸运水晶指南。","faq.q6":"什么是民画符？","faq.a6":"依你的八字最需要的五行而画的韩国民画风护符，竖版 9:16，专为手机锁屏制作。$29 合订本以 PNG 形式附送——既是开运护符，也是手机壁纸。","faq.q7":"我的出生资料会保密吗？","faq.a7":"出生资料只用于制作你的报告，绝不外传，也不会公开。","faq.q8":"下单前可以先问问题吗？","faq.a8":"当然。发邮件给我们，我们会尽快回复。","faq.q9":"什么是幸运水晶指南？","faq.a9":"我们会依你的八字看五行强弱，并针对最需要的五行推荐宝石与水晶，以及日常生活中简单的佩戴方式。两种报告都包含在内。","contact.title":"准备好看看你的 2027 了吗？","contact.lead":"一张八字，一位命理师，一份诚实的来年解读。","contact.btn1":"2027 运势报告 · $19","contact.btn2":"人生大运＋2027 合订本 · $29","contact.mail":"有问题？","footer.tagline":"釜山真实命理师的 K-Saju","footer.location":"韩国釜山全浦站附近 · 韩国时间 13:00–20:00（预约制）","footer.threads":"Threads — 即将开通","footer.privacy":"隐私：出生资料仅用于制作你的报告。","footer.rights":"© 2026 Ehwaroun。仅供参考与自省。","bar.p1":"2027 运势","bar.p2":"大运＋2027"},"ko":{"meta.title":"2027 K-Saju 사주 리포트 | 부산 전포 실제 사주 매장 이화로운","meta.desc":"부산 전포 실제 사주 매장 원장이 직접 풀이한 개인 2027 사주 PDF. 30쪽 $19(행운 원석 가이드 포함), 평생 대운 32쪽＋2027 합본 $29(맞춤 민화 부적 9:16 휴대폰 배경화면 포함).","nav.plans":"리포트·가격","nav.how":"주문 방법","nav.about":"원장 소개","nav.faq":"자주 묻는 질문","brand.sub":"부산 실제 사주 선생님 K-Saju","draft.bar":"미리보기 초안 — 결제·폼 링크가 아직 연결되지 않았습니다. 공유 전에 YOUR_… 자리표시자를 바꿔 주세요.","hero.eyebrow":"K-SAJU · 부산 전포 · 실제 매장에서","hero.title":"당신의 2027년, 부산의 실제 사주 선생님이 직접 씁니다.","hero.launch":"런칭 특가 · 2027 운세 리포트 $19 · 평생 대운 + 2027 합본 $29","hero.lead":"30쪽 개인 2027 운세 리포트와 맞춤 행운 원석 가이드 — 또는 62쪽 평생 대운＋2027 합본에, 당신의 명식대로 그린 9:16 휴대폰 배경화면용 맞춤 민화 부적까지. 모든 명식을 부산 전포역 앞 매장에서 직접 풀어 씁니다.","hero.cta1":"두 가지 리포트 보기","hero.cta2":"주문 방법","hero.badge1":"부산 실제 오프라인 매장","hero.badge2":"맞춤 행운 원석 가이드 포함","hero.badge3":"민화 부적 9:16 휴대폰 배경화면($29 합본)","hero.badge4":"24시간 내 이메일로 PDF","hero.note":"2027 丁未 · 붉은 염소의 해","hero.pick1.k":"$29 합본에 포함","hero.pick1.t":"맞춤 민화 부적 · 9:16 휴대폰 배경화면","hero.pick1.d":"당신의 명식에 맞춰 그린 민화 부적 — 잠금 화면에 바로 설정하세요.","hero.pick2.k":"모든 리포트에 포함","hero.pick2.t":"맞춤 행운 원석 가이드","hero.pick2.d":"오행을 기준으로 고른 원석 — 무엇을 곁에 두면 좋고, 왜 그런지.","trust.1.t":"직접 풀이","trust.1.d":"자동 생성이 아닌, 부산 매장에서 손으로","trust.2.t":"행운 원석 가이드","trust.2.d":"당신의 오행에 맞춘 원석","trust.3.t":"민화 부적 · 9:16","trust.3.d":"합본에 맞춤 휴대폰 배경화면","trust.4.t":"24시간","trust.4.d":"24시간 내 이메일로 PDF","why.eyebrow":"다른 이유","why.title":"자동으로 찍어 내는 운세와 다른 점","why.lead":"생년월일을 넣으면 문단 하나가 나오는 사이트는 많습니다. 이건 다릅니다. 문과 책상, 맞은편에 앉은 사람이 있는 실제 사주 상담에서 나옵니다.","why.1.t":"부산의 실제 매장","why.1.d":"이화로운은 부산 전포역 인근의 사주·타로 살롱입니다. 13:00~20:00 예약제로 운영해요. 매장에서 손님을 직접 상담하는 선생님이 리포트도 직접 씁니다.","why.2.t":"정확히 계산한 당신의 명식","why.2.d":"정확한 생년월일시와 출생 도시로 사주 여덟 글자(八字)를 세우고, 오행 균형과 10년 대운, 24절기에 맞춘 2027년 월별 흐름을 봅니다.","why.3.t":"실제 결정에 쓸 수 있게","why.3.d":"커리어, 돈, 연애, 이사, 이직, 매매, 건강과 조심할 시기까지 — 수수께끼가 아닌 바로 쓸 수 있는 말로 적습니다.","why.4.t":"민화 배경화면 + 원석 가이드","why.4.d":"$29 합본에는 잠금 화면용 9:16 민화풍 부적이 더해지고, 모든 리포트에는 오행을 기준으로 한 행운 원석 가이드가 함께 들어갑니다.","inside.eyebrow":"리포트 구성 · 30쪽","inside.title":"2027 운세 리포트 구성","inside.lead":"모든 페이지가 당신의 명식을 기준으로 쓰입니다. 일반 별자리 운세가 아닙니다.","inside.1.t":"2027 丁未 — 한 해 총론","inside.1.d":"붉은 염소의 해가 당신에게 여는 것과 요구하는 것.","inside.2.t":"12개월 월별 운세","inside.2.d":"2027년 한 달에 한 쪽 — 커리어·재물·사람·건강 점수와 함께.","inside.3.t":"커리어와 사업","inside.3.d":"밀어붙일 때와 지킬 때, 변화에 좋은 달.","inside.4.t":"재물과 수입","inside.4.d":"수입이 들어오는 달, 지출 위험, 계약하거나 기다릴 달.","inside.5.t":"연애와 관계","inside.5.d":"인연이 좋은 시기, 그리고 이미 있는 관계를 안정시키는 법.","inside.6.t":"이사 · 이직 · 매매","inside.6.d":"이사나 거래가 더 잘 풀리는 달.","inside.7.t":"건강과 주의 시기","inside.7.d":"기운이 낮아지는 달, 몸과 마음에서 살펴볼 것.","inside.8.t":"좋은 날","inside.8.d":"큰 결정, 개업, 시작하기 좋은 2027년의 날짜.","inside.9.t":"맞춤 행운 원석 가이드","inside.9.d":"한눈에 보는 오행 균형과, 부족한 오행을 채워 줄 원석.","inside.10.t":"2027 민화 휴대폰 배경화면(9:16)","inside.10.d":"잠금 화면 크기에 맞춘 9:16 민화풍 개운 부적.","inside.preview.caption":"예시 구성 — 리포트와 부적은 당신의 명식에 맞춰 새로 만듭니다.","inside.preview.talisman":"맞춤 민화 부적 · 9:16 휴대폰 배경화면(예시)","gem.kicker":"맞춤 행운 원석 가이드","gem.title":"오행에 맞춘 원석","gem.1":"그린 아벤추린","gem.2":"시트린","gem.3":"아메시스트","gem.note":"예시 추천 — 실제 추천은 명식에 맞춰 새로 고릅니다.","bundle.eyebrow":"합본 · 62쪽 + 부적","bundle.title":"평생 대운 + 2027 합본 구성","bundle.lead":"2027 운세 리포트 전체(행운 원석 가이드 포함)에, 길게 보는 평생 대운과 잠금 화면용 맞춤 부적이 더해집니다.","bundle.1.t":"평생 대운 리포트 · 32쪽","bundle.1.d":"청년기부터 노년기까지 10년 단위 대운: 황금기는 언제인지, 전환점은 어디인지, 커리어·재물·연애·가정·건강이 어떻게 흐르는지.","bundle.2.t":"2027 운세 리포트 · 30쪽","bundle.2.d":"다가오는 한 해를 월별로.","bundle.3.t":"맞춤 민화 부적 · 9:16 휴대폰 배경화면","bundle.3.d":"당신의 명식에 가장 필요한 오행을 살려 그린 9:16 세로형 민화 부적. 휴대폰 잠금 화면 크기에 맞춰, 폰을 들 때마다 보이는 개운 부적입니다.","bundle.4.t":"맞춤 행운 원석 가이드","bundle.4.d":"오행 풀이와 함께 부족한 오행을 돕는 원석, 그리고 일상에서 간단히 곁에 두는 법.","bundle.stat1.n":"62","bundle.stat1.l":"쪽 PDF","bundle.stat2.n":"9:16","bundle.stat2.l":"민화 부적 배경화면","bundle.stat3.n":"24h","bundle.stat3.l":"이메일 발송","plans.eyebrow":"리포트와 가격","plans.title":"리포트 선택","plans.lead":"한 번 결제, 한 통의 이메일 — 구독도 앱도 없습니다. 두 리포트 모두 행운 원석 가이드가 포함됩니다.","plan1.badge":"런칭 특가","plan1.name":"2027 K-Saju 운세 리포트","plan1.price":"$19","plan1.unit":"USD · 1회 결제","plan1.tag":"다가오는 한 해를, 달마다.","plan1.f1":"30쪽 개인 PDF","plan1.f2":"2027 丁未 흐름 + 12개월 월별 운세","plan1.f3":"커리어 · 재물 · 연애 · 이사 · 이직 · 매매","plan1.f4":"건강·주의 시기 · 좋은 날","plan1.f5":"맞춤 행운 원석 가이드","plan1.f6":"2027 민화 휴대폰 배경화면(9:16)","plan1.f7":"24시간 내 이메일 발송","plan1.btn":"PayPal로 $19 결제","plan1.note":"PayPal 계정 또는 모든 신용/체크카드","plan2.badge":"런칭 특가 · 풀 합본","plan2.name":"평생 대운 + 2027 합본","plan2.price":"$29","plan2.unit":"USD · 1회 결제","plan2.tag":"62쪽 + 잠금 화면을 위한 맞춤 부적.","plan2.f1":"2027 운세 리포트(30쪽) 전체 포함","plan2.f2":"+ 평생 대운 리포트(32쪽)","plan2.f3":"10년 단위 대운을 차례로","plan2.f4":"인생 전 영역의 황금기와 전환점","plan2.f5":"+ 맞춤 민화 부적 · 9:16 휴대폰 배경화면","plan2.f6":"오행에 맞춰 그려, 잠금 화면에 바로 설정","plan2.f7":"24시간 내 이메일 발송","plan2.btn":"PayPal로 $29 결제","plan2.note":"PayPal 계정 또는 모든 신용/체크카드","plans.secure":"PayPal에서 안전하게 결제합니다. 결제 직후 PayPal 영수증이 발송되니 보관해 주세요.","how.eyebrow":"간단한 3단계","how.title":"주문 방법 — 간단한 3단계","how.lead":"결제부터 메일함 도착까지: 보통 당일, 늦어도 24시간 안에.","how.1.t":"PayPal로 결제","how.1.d":"위에서 $19 또는 $29를 누르세요. PayPal 계정이나 신용/체크카드로 결제할 수 있습니다.","how.2.t":"생년월일시 보내기","how.2.d":"1분이면 되는 폼: 생년월일시, 성별, 출생 도시, 양력/음력, 리포트를 받을 이메일.","how.2.btn":"생년월일시 입력 폼 열기","how.2.note":"PayPal 영수증 번호를 준비해 두시면 주문 확인이 빨라요.","how.3.t":"24시간 내 리포트 수령","how.3.d":"개인 PDF를 이메일로 보내 드립니다. 합본에는 9:16 휴대폰 배경화면용 맞춤 민화 부적이 함께 옵니다. 발송 전 원장이 직접 확인합니다.","how.help":"이미 결제하셨나요? 생년월일시 폼 작성하기 →","prepare.title":"주문 전에 준비해 주세요","prepare.1":"생년월일 — 년, 월, 일","prepare.2":"출생 시간 — 시, 분(대략 기억나도 괜찮아요)","prepare.3":"성별","prepare.4":"출생 도시 / 국가","prepare.5":"양력인지 음력인지","prepare.6":"받을 이메일 주소","master.eyebrow":"원장 소개","master.title":"리포트를 쓰는 사람","master.lead":"이화 — 부산 전포의 사주 선생님.","master.p1":"이화로운은 이화 선생님이 부산에서 운영하는 사주·타로 상담실 이름입니다. 전포역 인근 살롱에서 대면 상담을 하고, 채널 ‘이화 사주보는언니’에서는 따뜻한 언니 말투로 생활 속 사주를 전합니다.","master.p2":"이 리포트는 매장 책상 맞은편에서 드리는 상담 그대로를 쪽마다 적어 둔 것입니다. 보관하고, 다시 읽고, 달마다 펼쳐 보실 수 있어요.","master.p3":"사주는 참고와 성찰을 위한 안내입니다 — 정해진 운명이 아니라 지도에 가깝습니다.","master.quote":"“사주는 정해진 운명이 아니라 지도에 가깝습니다.”","master.fact1":"부산 전포역 인근","master.fact2":"13:00~20:00 · 예약제","master.fact3":"영어 · 简体中文 · 한국어","faq.eyebrow":"자주 묻는 질문","faq.title":"자주 묻는 질문","faq.q1":"출생 시간을 정확히 모르면요?","faq.a1":"가장 가까운 시각을 적고 ‘불확실’이라고 표시해 주세요. 시주는 잠정으로 두고 풀이합니다 — 년·월·일주는 그대로 정확합니다.","faq.q2":"음력 생일도 되나요?","faq.a2":"네. 폼에서 ‘음력’을 고르고 집에 기록된 날짜 그대로 적어 주세요. 윤달이면 함께 적어 주세요. 명식 계산할 때 알아서 바꿉니다.","faq.q3":"해외에 살아요. 시간대는 어떻게 하나요?","faq.a3":"태어난 곳에 기록된 출생 시간과 도시 그대로 적어 주세요. 명식 계산 때 한국 표준시로 바꿉니다.","faq.q4":"리포트는 무슨 언어로 오나요?","faq.a4":"영어, 简体中文, 한국어 중 선택할 수 있습니다. 생년월일시 폼에서 골라 주세요.","faq.q5":"리포트는 어떻게 받나요?","faq.a5":"생년월일시를 받은 뒤 24시간 안에 이메일로 PDF를 보내 드립니다. 합본에는 9:16 PNG 맞춤 민화 부적이 함께 오고, 모든 리포트에 행운 원석 가이드가 포함됩니다.","faq.q6":"민화 부적은 무엇인가요?","faq.a6":"당신의 명식에 가장 필요한 오행을 살려 그린 세로 9:16 민화풍 부적으로, 휴대폰 잠금 화면에 맞춘 사이즈입니다. $29 합본에 PNG로 함께 오며, 개운 부적이자 배경화면입니다.","faq.q7":"생년월일 정보는 안전한가요?","faq.a7":"생년월일시는 오직 리포트 제작에만 씁니다. 누구에게도 공유하거나 공개하지 않습니다.","faq.q8":"주문 전에 질문해도 되나요?","faq.a8":"물론입니다. 메일 주시면 최대한 빨리 답장드립니다.","faq.q9":"행운 원석 가이드는 무엇인가요?","faq.a9":"명식에서 오행 균형을 보고, 가장 필요한 오행을 도와줄 원석을 추천해 드립니다. 일상에서 간단히 곁에 두는 법도 함께 적어요. 두 리포트 모두에 포함됩니다.","contact.title":"2027년, 지금 확인해 보시겠어요?","contact.lead":"한 장의 명식, 한 사람의 선생님, 솔직한 한 해의 풀이.","contact.btn1":"2027 운세 리포트 · $19","contact.btn2":"평생 대운 + 2027 합본 · $29","contact.mail":"궁금한 점은","footer.tagline":"부산 실제 사주 선생님이 쓰는 K-Saju","footer.location":"부산 전포역 인근 · 13:00~20:00(예약제)","footer.threads":"Threads — 준비 중","footer.privacy":"개인정보: 생년월일시는 리포트 제작에만 사용합니다.","footer.rights":"© 2026 이화로운. 참고와 성찰을 위한 안내입니다.","bar.p1":"2027 운세","bar.p2":"평생 대운 + 2027"}};
+(function () {
+  var I18N = window.KSAJU_I18N || {};
+  function apply(lang) {
+    if (!I18N[lang]) lang = 'en';
+    var dict = I18N[lang];
+    document.documentElement.lang = (lang === 'zh') ? 'zh-CN' : (lang === 'ko' ? 'ko' : 'en');
+    var nodes = document.querySelectorAll('[data-i18n]');
+    for (var i = 0; i < nodes.length; i++) {
+      var k = nodes[i].getAttribute('data-i18n');
+      if (Object.prototype.hasOwnProperty.call(dict, k)) nodes[i].textContent = dict[k];
+    }
+    if (Object.prototype.hasOwnProperty.call(dict, 'meta.title')) document.title = dict['meta.title'];
+    var md = document.querySelector('meta[name="description"]');
+    if (md && dict['meta.desc']) md.setAttribute('content', dict['meta.desc']);
+    var btns = document.querySelectorAll('.lang-btn');
+    for (var j = 0; j < btns.length; j++) {
+      var on = btns[j].getAttribute('data-lang') === lang;
+      btns[j].classList.toggle('on', on);
+      btns[j].setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+    try { localStorage.setItem('ksaju_lang', lang); } catch (e) {}
+  }
+  var btns2 = document.querySelectorAll('.lang-btn');
+  for (var b = 0; b < btns2.length; b++) {
+    btns2[b].addEventListener('click', function () { apply(this.getAttribute('data-lang')); });
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('ksaju_lang'); } catch (e) {}
+  var nav = (navigator.language || 'en').toLowerCase();
+  var init = saved || (nav.indexOf('zh') === 0 ? 'zh' : (nav.indexOf('ko') === 0 ? 'ko' : 'en'));
+  apply(init);
+
+  /* draft notice: shows only while YOUR_ placeholders remain */
+  var links = document.querySelectorAll('a[href*="YOUR_"]');
+  if (links.length) {
+    var bar = document.getElementById('draft-bar');
+    if (bar) bar.hidden = false;
+    for (var n = 0; n < links.length; n++) {
+      links[n].addEventListener('click', function (ev) {
+        ev.preventDefault();
+        if (bar) {
+          bar.classList.add('flash');
+          bar.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          setTimeout(function () { bar.classList.remove('flash'); }, 1300);
+        }
+      });
+    }
+  }
+})();
+</script>
+</body>
+</html>
